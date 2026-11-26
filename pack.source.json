@@ -135,5 +135,8 @@
     }
   ],
   "name": "Craftuccino",
-  "revision": 1
+  "revision": 2,
+  "shaders": [
+    "complementary-unbound"
+  ]
 }
