@@ -1,0 +1,268 @@
+{
+  "schema": 1,
+  "name": "Craftuccino",
+  "revision": 1,
+  "minecraft": "26.3",
+  "loader": {
+    "type": "fabric",
+    "version": "0.20.1"
+  },
+  "mods": [
+    {
+      "name": "AmbientSounds",
+      "file": "AmbientSounds_FABRIC_v6.3.11_mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/fM515JnW/versions/LFUkYKC1/AmbientSounds_FABRIC_v6.3.11_mc26.3.jar",
+      "sha512": "bd042fec99c1178f5521166f4a0284a2d5d9780e43a20404b62933f3870bfa957ec30c038173df14ce615b095e73b5a78484a416d8b02c8aeadf2973f53426d0",
+      "size": 84825097,
+      "page": "https://modrinth.com/mod/ambientsounds"
+    },
+    {
+      "name": "CreativeCore",
+      "file": "CreativeCore_FABRIC_v2.14.25_mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/pB8O6fTf/CreativeCore_FABRIC_v2.14.25_mc26.3.jar",
+      "sha512": "850a061691e57815ba9ab5df9c6ff2ab2a452496660059fec0c6fdeb10cee18b3fd67b3f7b7c5aea5725db5da1df2df68a0b5d9cc04c0ba251524aabac2f4890",
+      "size": 1422746,
+      "page": "https://modrinth.com/mod/creativecore"
+    },
+    {
+      "name": "Explorify",
+      "file": "Explorify v1.6.6.mod.jar",
+      "url": "https://cdn.modrinth.com/data/HSfsxuTo/versions/oyrAnNG8/Explorify%20v1.6.6.mod.jar",
+      "sha512": "d4368c83b493c6fcf9b489cd91b4d1e468d695d099d9df3845a6fcee07ef58dc35074557d0108627b98c9941b1e6a6c0bcdbbcd121e8915514a21b91e9d38530",
+      "size": 775401,
+      "page": "https://modrinth.com/mod/explorify"
+    },
+    {
+      "name": "Geophilic",
+      "file": "Geophilic v3.7.mod.jar",
+      "url": "https://cdn.modrinth.com/data/hl5OLM95/versions/5kFV8CEz/Geophilic%20v3.7.mod.jar",
+      "sha512": "7731d6d7f85af0dc9eb232138b1dc1096f083d13a9f3e592b84f6c89a97cca0c642c68d5943e0e63bd35e93002708b945554991f519b754a04c6eec058305c19",
+      "size": 1115993,
+      "page": "https://modrinth.com/mod/geophilic"
+    },
+    {
+      "name": "Iceberg",
+      "file": "Iceberg-26.3-fabric-1.4.3.1.jar",
+      "url": "https://cdn.modrinth.com/data/5faXoLqX/versions/zhVGUJyW/Iceberg-26.3-fabric-1.4.3.1.jar",
+      "sha512": "22ab9c3394a289b16463c00116c44013e421bfca16f5370b92f32a193675322a9f47be47b21058721ecb2ce9ba534723bb1f39fd83e0c17dd0573d228a44ad4f",
+      "size": 361211,
+      "page": "https://modrinth.com/mod/iceberg"
+    },
+    {
+      "name": "ImmediatelyFast",
+      "file": "ImmediatelyFast-Fabric-1.17.1+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/3MP9UR23/ImmediatelyFast-Fabric-1.17.1%2B26.3.jar",
+      "sha512": "8e139589fd995bce3d485a34d92a07243964212f7ed2e4fc2f6de5b9a74d0f59b03252e7ce40c64e006cf3e21bed5de27b830d33ef048b286e041f6178ad8428",
+      "size": 99586,
+      "page": "https://modrinth.com/mod/immediatelyfast"
+    },
+    {
+      "name": "Legendary Tooltips",
+      "file": "LegendaryTooltips-26.3-fabric-1.6.3.jar",
+      "url": "https://cdn.modrinth.com/data/atHH8NyV/versions/Yqi0k5XH/LegendaryTooltips-26.3-fabric-1.6.3.jar",
+      "sha512": "1c11ae09fed974b61d0e4ff915625fcb6f7992f196cd87fb48bcef58355932e68b19d319a8373660afa565ef2c2ab0157ad03c50b22552d1ed1c3eb7884cccb1",
+      "size": 67549,
+      "page": "https://modrinth.com/mod/legendary-tooltips"
+    },
+    {
+      "name": "Presence Footsteps",
+      "file": "PresenceFootsteps-1.14.1+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/rcTfTZr3/versions/PV68dcBA/PresenceFootsteps-1.14.1%2B26.3.jar",
+      "sha512": "de521483f351059ffd4ec0d4d88a91e8a0a9d3fc1f0246eec733527d4f3c73c78815a70c7e683c68bad32ee1e739118d52b2da66a2733805f863c1bda1acd70c",
+      "size": 5765525,
+      "page": "https://modrinth.com/mod/presence-footsteps"
+    },
+    {
+      "name": "Prism",
+      "file": "Prism-26.3-fabric-1.1.3.jar",
+      "url": "https://cdn.modrinth.com/data/1OE8wbN0/versions/ETN2U7Rc/Prism-26.3-fabric-1.1.3.jar",
+      "sha512": "fe6c9760c85ca6157e3219b1d61004ab8b2190a5ae9ccd1475a4ed2eec121dcf6c02883bb7575b4a31667c4f2d477d92081656c582f5274ee85a262fa9fb874f",
+      "size": 60462,
+      "page": "https://modrinth.com/mod/prism-lib"
+    },
+    {
+      "name": "Subtle Effects",
+      "file": "SubtleEffects-fabric-26.3-1.15.3.jar",
+      "url": "https://cdn.modrinth.com/data/4q8UOK1d/versions/igsrd43g/SubtleEffects-fabric-26.3-1.15.3.jar",
+      "sha512": "8f8dec70514af9a5622cec5dbeb464d5c2435017d8212a3af6f8f91907177b97875ed2fbcd362193f16320023c0773e55cd916486088fa260c787f69a14a4b4d",
+      "size": 3546137,
+      "page": "https://modrinth.com/mod/subtle-effects"
+    },
+    {
+      "name": "AppleSkin",
+      "file": "appleskin-fabric-mc26.3-3.0.10.jar",
+      "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/PHjDtQay/appleskin-fabric-mc26.3-3.0.10.jar",
+      "sha512": "17d257af419b7530aa8617c2e8c0e4bbfabcf888f26655790e0188e7957e0bcd931f85f9a4c69fd27e889dee5082cf7b2b8741a14a6ed4425e9ef4bfe13a8b8c",
+      "size": 180194,
+      "page": "https://modrinth.com/mod/appleskin"
+    },
+    {
+      "name": "Continuity",
+      "file": "continuity-3.0.1+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/1IjD5062/versions/Jt2sCWTQ/continuity-3.0.1%2B26.3.jar",
+      "sha512": "1ec1e3b2f73c26b19445d664822a8936e9076f4d8855a2ed5fac19786daa8da42da8fdc9526c4a53c227a82819a87ad8e73d5b4fc003f6519c50454c33014f04",
+      "size": 1002033,
+      "page": "https://modrinth.com/mod/continuity"
+    },
+    {
+      "name": "Dungeons and Taverns",
+      "file": "dungeons-and-taverns-6.2.0.jar",
+      "url": "https://cdn.modrinth.com/data/tpehi7ww/versions/SeFWyzVX/dungeons-and-taverns-6.2.0.jar",
+      "sha512": "50026030aad407fac8cb461d3bc334fd53fc938ead4d80d618fa71c8d020c91c66e77649dea2331e977831d0363e6a39cdb734b8d91060364528baf1ecfc9a0a",
+      "size": 42569145,
+      "page": "https://modrinth.com/mod/dungeons-and-taverns"
+    },
+    {
+      "name": "Dungeons and Taverns Ancient City Overhaul",
+      "file": "dungeons-and-taverns-ancient-city-overhaul-4.jar",
+      "url": "https://cdn.modrinth.com/data/DNuNq5bb/versions/Zt3x0n1M/dungeons-and-taverns-ancient-city-overhaul-4.jar",
+      "sha512": "4e533a905557c6eb3f7d106ee7e618c63ffdc06d219b593a953822db9345c92ea8d528f39d7c0d863807df7b7f770f6536a546da76b617d27914965804904e06",
+      "size": 1202752,
+      "page": "https://modrinth.com/mod/dungeons-and-taverns-ancient-city-overhaul"
+    },
+    {
+      "name": "Dungeons and Taverns Woodland Mansion Overhaul",
+      "file": "dungeons-and-taverns-woodland-mansion-overhaul-2.2.1.jar",
+      "url": "https://cdn.modrinth.com/data/3GfxWFCy/versions/EPLwoEkn/dungeons-and-taverns-woodland-mansion-overhaul-2.2.1.jar",
+      "sha512": "ac268ca6254052a6e134edc38f4e3fa914ede99735a5f636bd33d265a95cbee8f260af81236da43e0791b1d243c8a878f3d87ec5788825e8a0956aba2f38326f",
+      "size": 5917344,
+      "page": "https://modrinth.com/mod/dungeons-and-taverns-woodland-mansion-overhaul"
+    },
+    {
+      "name": "[EMF] Entity Model Features",
+      "file": "entity_model_features-3.3.12-26.3-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/vF6qLXsA/entity_model_features-3.3.12-26.3-fabric.jar",
+      "sha512": "4572fc065e757264947aff35a96d17d5e45d4b43e8e385b9a207f5380a8f43da5dbf8e10f30a7bc7cc4c0c8f7999717b4dd22d325667bdf8a0de6e839ad81efc",
+      "size": 665386,
+      "page": "https://modrinth.com/mod/entity-model-features"
+    },
+    {
+      "name": "[ESF] Entity Sound Features",
+      "file": "entity_sound_features-0.8.2-26.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/IMuO8COj/versions/wLbaCWaA/entity_sound_features-0.8.2-26.1-fabric.jar",
+      "sha512": "9b5f604af03ff829f819d12c77acc36e3891a2735a2dac2c2aa862d307541b90813839d1133478561ca60ec61bba84433e40ee674b8ef23e6614119851c7e87e",
+      "size": 96666,
+      "page": "https://modrinth.com/mod/esf"
+    },
+    {
+      "name": "[ETF] Entity Texture Features",
+      "file": "entity_texture_features-7.2.7-26.3-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/svwZ2o4d/entity_texture_features-7.2.7-26.3-fabric.jar",
+      "sha512": "69193c58d4d05e08fea9afa34cc47563e9b9e95aa2da276441085ade44ed36f8123b9cc1a2938f9ecac9aea6fd9ceb51120dd20f7284337a3bb592bc3b904336",
+      "size": 798322,
+      "page": "https://modrinth.com/mod/entitytexturefeatures"
+    },
+    {
+      "name": "Entity Culling",
+      "file": "entityculling-fabric-1.12.2-mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/42iHT1ru/entityculling-fabric-1.12.2-mc26.3.jar",
+      "sha512": "501bd756285ebbd887a63d57c4680da5d7b21877b07928ed6cbd33c354ecb7a288f1d62d60d83e6b7ffb22406ee3b1b53ec874a05f0daba790392fbf0a5c7d0c",
+      "size": 1522839,
+      "page": "https://modrinth.com/mod/entityculling"
+    },
+    {
+      "name": "Fabric API",
+      "file": "fabric-api-0.166.2+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/Zns5SSRA/fabric-api-0.166.2%2B26.3.jar",
+      "sha512": "fb686a9fa923248328107a12498229d6951e316257f18b7d0e4cbd6885ba447ed50a44076a8a5ba47cfe2043b329db3587ab000aeab1face26b2587a5d4ba6b5",
+      "size": 1797523,
+      "page": "https://modrinth.com/mod/fabric-api"
+    },
+    {
+      "name": "Fabric Language Kotlin",
+      "file": "fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
+      "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/SKW1BTL3/fabric-language-kotlin-1.14.2%2Bkotlin.2.4.21.jar",
+      "sha512": "7fb475c4a7e7bdf8d0aca4b5798a58a354c51443d5b1fbde3e8cf34dfbf7191ef4238b5f07d08ec9490ec180b371624523326c3ad45d4ed2b2be541de9407e5d",
+      "size": 8142878,
+      "page": "https://modrinth.com/mod/fabric-language-kotlin"
+    },
+    {
+      "name": "FerriteCore",
+      "file": "ferritecore-9.0.0-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar",
+      "sha512": "d81fa97e11784c19d42f89c2f433831d007603dd7193cee45fa177e4a6a9c52b384b198586e04a0f7f63cd996fed713322578bde9a8db57e1188854ae5cbe584",
+      "size": 72677,
+      "page": "https://modrinth.com/mod/ferrite-core"
+    },
+    {
+      "name": "Fzzy Config",
+      "file": "fzzy_config-0.7.7+fix3+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/YkOumqzV/fzzy_config-0.7.7%2Bfix3%2B26.3.jar",
+      "sha512": "bbf47ab921fec1215d6e59ab0d875b565c22bbf039ae985b6e64313412b66835c443006c428ac9b8ef7ba396a4e0aa2bb0d65126c95a595bc56376655cb1c9ee",
+      "size": 2375413,
+      "page": "https://modrinth.com/mod/fzzy-config"
+    },
+    {
+      "name": "Geckolib",
+      "file": "geckolib-fabric-26.3-5.5.7.jar",
+      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/kSxHvs99/geckolib-fabric-26.3-5.5.7.jar",
+      "sha512": "c7c89bd6c5f2801ef1575e2e1212202f5a3eff480d73503beff12b1d60dfb751112fccf36e36c243b26b6b492261cef12d8b2c1a92a734bb0b621daa8c158fc5",
+      "size": 1191230,
+      "page": "https://modrinth.com/mod/geckolib"
+    },
+    {
+      "name": "Iris Shaders",
+      "file": "iris-fabric-1.11.7+mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/vTN4NRGW/iris-fabric-1.11.7%2Bmc26.3.jar",
+      "sha512": "d8d3312f77fc52a48e4a6cd836fda33669bdebcb4de0b8c0d30adc808b287330a533e0baef355cc1ce6336a26851d9775369a802a4666b7b7a6266af20088f42",
+      "size": 2850938,
+      "page": "https://modrinth.com/mod/iris"
+    },
+    {
+      "name": "Lighty",
+      "file": "lighty-fabric-4.0.1+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/yjvKidNM/versions/37cxXiE9/lighty-fabric-4.0.1%2B26.3.jar",
+      "sha512": "e606a84b357d36bddbc09b55aea825e158c45ef7b3bb931eb082e6e3379f1fc6b2cdde2f102d5d16b13b3ad7a11bd64ba8c1435c186bc2cca5f131b2486e4eb7",
+      "size": 86891,
+      "page": "https://modrinth.com/mod/lighty"
+    },
+    {
+      "name": "3D Skin Layers",
+      "file": "skinlayers3d-fabric-1.11.4-mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/gjM2TO0L/skinlayers3d-fabric-1.11.4-mc26.3.jar",
+      "sha512": "1a93ba9f726f8053e111abbe225f67b85e74bdfb78955711218ef103e670bc2c0f011f5911bf725686b79a1b85cecbb1ba733bf1b2eaa2856e53c4f842680627",
+      "size": 1892299,
+      "page": "https://modrinth.com/mod/3dskinlayers"
+    },
+    {
+      "name": "Sodium Extra",
+      "file": "sodium-extra-fabric-0.9.4+mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/te2y9qZn/sodium-extra-fabric-0.9.4%2Bmc26.3.jar",
+      "sha512": "a2e8d8416a556b7a351460a06407119eaba62f06636377001720bbda9b797dc881b2bb4528fb75a0459fee34475db529858633b6b86b545a72d0f13cf3c2b7bb",
+      "size": 465553,
+      "page": "https://modrinth.com/mod/sodium-extra"
+    },
+    {
+      "name": "Sodium",
+      "file": "sodium-fabric-0.9.2+mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/bAZQdGpg/sodium-fabric-0.9.2%2Bmc26.3.jar",
+      "sha512": "f3f260f204b8ce5e8777c2c73f537956755ec61f3817b0b78b5e5568e8aa40f14891f146475075109747665c7c88a45ca0ca9a8df3c68d79c58ecdaa8d8c4b93",
+      "size": 1908068,
+      "page": "https://modrinth.com/mod/sodium"
+    },
+    {
+      "name": "Sound Physics Remastered",
+      "file": "sound-physics-remastered-fabric-1.5.4+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/29UOgzLw/sound-physics-remastered-fabric-1.5.4%2B26.3.jar",
+      "sha512": "dcd812a812ce04d87dbab0bf24fc42ef6a3ddd8150a98e45c78963bb0bfaf6cba6b9464101cf8a8d4d9551bc4ae0c300913b99715eaff787aba744a3c08317f2",
+      "size": 205629,
+      "page": "https://modrinth.com/mod/sound-physics-remastered"
+    },
+    {
+      "name": "Xaero's Minimap",
+      "file": "xaerominimap-fabric-26.3-26.6.2.jar",
+      "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/MfxfgXaO/xaerominimap-fabric-26.3-26.6.2.jar",
+      "sha512": "edf57b80cfe0e0fe229728a6babc3b25c364c07a0406bcdb3a21f73fc225b98954c68ff456c7b1af3182c48512f29d47238ddc501dbfd5eaca0a4609fddcc280",
+      "size": 2233189,
+      "page": "https://modrinth.com/mod/xaeros-minimap"
+    },
+    {
+      "name": "Xaero's World Map",
+      "file": "xaeroworldmap-fabric-26.3-1.47.2.jar",
+      "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/VM8lNSSM/xaeroworldmap-fabric-26.3-1.47.2.jar",
+      "sha512": "cac3c0fb3121ddebc7f073571dcbce5f1811ca001ea94ef03c1da667e8a3413144f570c4b593f632358eff98fa138631ed7907fd1bd5da7d43c037ea782125fb",
+      "size": 1488669,
+      "page": "https://modrinth.com/mod/xaeros-world-map"
+    }
+  ]
+}
