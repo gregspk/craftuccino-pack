@@ -1,0 +1,25 @@
+# craftuccino-pack
+
+Le pack Minecraft du groupe, lu automatiquement par le launcher
+[Craftuccino](https://github.com/gregspk/craftuccino). Les joueurs n'ont rien à
+choisir : à chaque ouverture et avant chaque partie, le launcher installe la
+version et les mods décrits ici, vérifie chaque fichier et retire les mods qui
+ne sont plus dans la liste.
+
+## Fichiers
+
+| Fichier | Rôle |
+|---|---|
+| `pack.source.json` | Ce que tu écris : version de Minecraft, Fabric, liste des mods Modrinth. |
+| `pack.json` | Généré par l'outil `craftuccino-pack`, lu par le launcher. Ne pas l'éditer à la main. |
+| `mods/` | Mods perso absents de Modrinth (facultatif). |
+
+## Changer le pack
+
+1. Modifie `pack.source.json` (et augmente `revision`).
+2. Régénère `pack.json` avec l'outil (voir `docs/PACK.md` dans le dépôt craftuccino).
+3. Commit et push des deux fichiers. Les joueurs sont mis à jour au prochain lancement.
+
+Ce dépôt doit rester **public** : le launcher le lit sans aucun jeton.
+
+Craftuccino n'est pas un produit officiel Mojang ni Microsoft.
