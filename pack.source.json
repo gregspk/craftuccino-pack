@@ -132,11 +132,22 @@
     {
       "project": "xaeros-world-map",
       "version": "fabric-26.3-1.47.2"
+    },
+    {
+      "project": "cloth-config",
+      "version": "26.3.161+fabric"
     }
   ],
   "name": "Craftuccino",
-  "revision": 2,
+  "revision": 3,
   "shaders": [
     "complementary-unbound"
-  ]
+  ],
+  "files": [
+    {
+      "name": "Traveler's Titles",
+      "file": "TravelersTitles-26.3-Fabric-1.0.0.jar"
+    }
+  ],
+  "files_base_url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/mods"
 }
