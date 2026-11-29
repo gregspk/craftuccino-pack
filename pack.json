@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Craftuccino",
-  "revision": 3,
+  "revision": 4,
   "minecraft": "26.3",
   "loader": {
     "type": "fabric",
@@ -287,6 +287,13 @@
       "url": "https://cdn.modrinth.com/data/R6NEzAwj/versions/QJiYQisE/ComplementaryUnbound_r5.10.zip",
       "sha512": "bccfca6b07ea4c75b3d7c8bfb875de54ecb3ce4416c960194974d887b65c2aebc9ebd2f6911356bdcb2b0f8740ce70adbf2fdf2e39698616c194104400f70e62",
       "size": 567391,
+      "mode": "always"
+    },
+    {
+      "path": "config/travelerstitles-fabric-1_21.toml",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/config/travelerstitles-fabric-1_21.toml",
+      "sha512": "018ad1f797846269301886b81219528a6c312c93d79d3bb77423ba3ac68f536e2a322759e50fe5d7ac10d8c8bccc69408485ddb6a9281f59599f0eb175c5fa66",
+      "size": 727,
       "mode": "always"
     }
   ]

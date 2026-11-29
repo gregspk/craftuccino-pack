@@ -139,7 +139,7 @@
     }
   ],
   "name": "Craftuccino",
-  "revision": 3,
+  "revision": 4,
   "shaders": [
     "complementary-unbound"
   ],
@@ -149,5 +149,12 @@
       "file": "TravelersTitles-26.3-Fabric-1.0.0.jar"
     }
   ],
-  "files_base_url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/mods"
+  "files_base_url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/mods",
+  "extras": [
+    {
+      "path": "config/travelerstitles-fabric-1_21.toml",
+      "mode": "always"
+    }
+  ],
+  "extras_base_url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras"
 }
