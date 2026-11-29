@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Craftuccino",
-  "revision": 4,
+  "revision": 5,
   "minecraft": "26.3",
   "loader": {
     "type": "fabric",
@@ -295,6 +295,27 @@
       "sha512": "018ad1f797846269301886b81219528a6c312c93d79d3bb77423ba3ac68f536e2a322759e50fe5d7ac10d8c8bccc69408485ddb6a9281f59599f0eb175c5fa66",
       "size": 727,
       "mode": "always"
+    },
+    {
+      "path": "options.txt",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/options.txt",
+      "sha512": "8e288829f892704a413bfdc82fd25204805ac5bef05a16214b1c1454ccf44cfee5441b01117f15e5a39e6f201c52505b16bfa476986c0c2c68693bbd76b85c45",
+      "size": 7282,
+      "mode": "once"
+    },
+    {
+      "path": "config/iris.properties",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/config/iris.properties",
+      "sha512": "3cb6db322e2c4af8e9422f346be57335344968ddf56ba00346ccc3fcc11a408095cf5b703d0bddd1683c94210ef468fde484cad7088a56212b2366e9846fd9f6",
+      "size": 272,
+      "mode": "once"
+    },
+    {
+      "path": "shaderpacks/ComplementaryUnbound_r5.10.zip.txt",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/shaderpacks/ComplementaryUnbound_r5.10.zip.txt",
+      "sha512": "b036c23d05f64f63c73f787c9697c8bc3029fcf1dfa49364ae3089a1d80800587b6758f8b7cb1a09568a7f1c83383b0bc4cd07bc27425466a176833131adcec8",
+      "size": 762,
+      "mode": "once"
     }
   ]
 }
