@@ -139,7 +139,7 @@
     }
   ],
   "name": "Craftuccino",
-  "revision": 5,
+  "revision": 6,
   "shaders": [
     "complementary-unbound"
   ],
@@ -166,6 +166,14 @@
     {
       "path": "shaderpacks/ComplementaryUnbound_r5.10.zip.txt",
       "mode": "once"
+    },
+    {
+      "path": "resourcepacks/VanillaTweaks_v1.1.zip",
+      "mode": "always"
+    },
+    {
+      "path": "resourcepacks/CustomPackV2.zip",
+      "mode": "always"
     }
   ],
   "extras_base_url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras"

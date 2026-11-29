@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Craftuccino",
-  "revision": 5,
+  "revision": 6,
   "minecraft": "26.3",
   "loader": {
     "type": "fabric",
@@ -316,6 +316,20 @@
       "sha512": "b036c23d05f64f63c73f787c9697c8bc3029fcf1dfa49364ae3089a1d80800587b6758f8b7cb1a09568a7f1c83383b0bc4cd07bc27425466a176833131adcec8",
       "size": 762,
       "mode": "once"
+    },
+    {
+      "path": "resourcepacks/VanillaTweaks_v1.1.zip",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/resourcepacks/VanillaTweaks_v1.1.zip",
+      "sha512": "f03a3e74c1db869694fc4a4481687c5e5cdf6528b8da10d9bc4511cebbde4cb55e0e3864e06fc783dd39f64e82080eee90eb68a9f9f9b194915e19e97b22714e",
+      "size": 6282948,
+      "mode": "always"
+    },
+    {
+      "path": "resourcepacks/CustomPackV2.zip",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/resourcepacks/CustomPackV2.zip",
+      "sha512": "8953877c82e368eddd6e41861eb8ea912527d89ba1f2bffa2e7e9fc9af45343deae1bf2fe9211ba1c5c517f03d06a80868c4dc247a687a52036f8a6f5872f918",
+      "size": 19271864,
+      "mode": "always"
     }
   ]
 }
