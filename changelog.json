@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "revisions": [
+    {
+      "revision": 6,
+      "date": "2026-11-29",
+      "added": [
+        "CustomPackV2",
+        "VanillaTweaks_v1.1"
+      ]
+    },
+    {
+      "revision": 5,
+      "date": "2026-11-29",
+      "settings": true
+    },
+    {
+      "revision": 4,
+      "date": "2026-11-29",
+      "settings": true
+    },
+    {
+      "revision": 3,
+      "date": "2026-11-29",
+      "added": [
+        "Cloth Config API",
+        "Traveler's Titles"
+      ]
+    },
+    {
+      "revision": 2,
+      "date": "2026-11-26",
+      "added": [
+        "ComplementaryUnbound_r5.10"
+      ]
+    },
+    {
+      "revision": 1,
+      "date": "2026-11-26",
+      "initial": true,
+      "minecraft": "26.3",
+      "loader": "0.20.1"
+    }
+  ]
+}
