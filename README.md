@@ -12,13 +12,14 @@ ne sont plus dans la liste.
 |---|---|
 | `pack.source.json` | Ce que tu écris : version de Minecraft, Fabric, liste des mods Modrinth. |
 | `pack.json` | Généré par l'outil `craftuccino-pack`, lu par le launcher. Ne pas l'éditer à la main. |
+| `changelog.json` | Généré par l'outil quand `revision` change : historique affiché dans Freshly Roasted. |
 | `mods/` | Mods perso absents de Modrinth (facultatif). |
 
 ## Changer le pack
 
 1. Modifie `pack.source.json` (et augmente `revision`).
 2. Régénère `pack.json` avec l'outil (voir `docs/PACK.md` dans le dépôt craftuccino).
-3. Commit et push des deux fichiers. Les joueurs sont mis à jour au prochain lancement.
+3. Commit et push de `pack.json`, `pack.source.json` et `changelog.json`. Les joueurs sont mis à jour au prochain lancement.
 
 Ce dépôt doit rester **public** : le launcher le lit sans aucun jeton.
 
