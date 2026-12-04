@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Craftuccino",
-  "revision": 6,
+  "revision": 7,
   "minecraft": "26.3",
   "loader": {
     "type": "fabric",
@@ -278,6 +278,14 @@
       "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/mods/TravelersTitles-26.3-Fabric-1.0.0.jar",
       "sha512": "99a23d900d920542f5e0499143bb349506a75508959baa5a3433cadfb698b756986cae1f33437febdcaf20d5442669ef97b7e5fbfa9552a04874cd2bfe1a7e1a",
       "size": 353665,
+      "page": null
+    },
+    {
+      "name": "CustomSkinLoader",
+      "file": "CustomSkinLoader_Universal-15.1.jar",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/mods/CustomSkinLoader_Universal-15.1.jar",
+      "sha512": "1c3ee525200d3dff69b19d4667f0c40155d0a8eedcfed4749ec8883fcf169bcf1123942a87ca73ecf46002fded35ec653bb902b0d3900c42f4eab0323793daf2",
+      "size": 222917,
       "page": null
     }
   ],

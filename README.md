@@ -24,3 +24,9 @@ ne sont plus dans la liste.
 Ce dépôt doit rester **public** : le launcher le lit sans aucun jeton.
 
 Craftuccino n'est pas un produit officiel Mojang ni Microsoft.
+
+## Mods tiers redistribués
+
+`mods/CustomSkinLoader_Universal-15.1.jar` : [CustomSkinLoader](https://github.com/xfl03/MCCustomSkinLoader)
+(xfl03, JLChnToZ, ZekerZhayard), licence GPL-3.0, fichier non modifié (licence
+incluse dans l'archive, sources sur le dépôt du projet).

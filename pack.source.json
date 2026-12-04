@@ -139,7 +139,7 @@
     }
   ],
   "name": "Craftuccino",
-  "revision": 6,
+  "revision": 7,
   "shaders": [
     "complementary-unbound"
   ],
@@ -147,6 +147,10 @@
     {
       "name": "Traveler's Titles",
       "file": "TravelersTitles-26.3-Fabric-1.0.0.jar"
+    },
+    {
+      "name": "CustomSkinLoader",
+      "file": "CustomSkinLoader_Universal-15.1.jar"
     }
   ],
   "files_base_url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/mods",
