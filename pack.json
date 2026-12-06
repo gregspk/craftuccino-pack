@@ -335,6 +335,13 @@
       "mode": "once"
     },
     {
+      "path": "config/ambientsounds-client.json",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/config/ambientsounds-client.json",
+      "sha512": "d83d2399ad07cc1c7759285a49fc6273dc3b6d9fc574764a6aac18b8084851ed217c1e95d0989570b0880e93f98a4289638898295378c17cee74de6defe10672",
+      "size": 27,
+      "mode": "once"
+    },
+    {
       "path": "shaderpacks/ComplementaryUnbound_r5.10.zip.txt",
       "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/shaderpacks/ComplementaryUnbound_r5.10.zip.txt",
       "sha512": "b036c23d05f64f63c73f787c9697c8bc3029fcf1dfa49364ae3089a1d80800587b6758f8b7cb1a09568a7f1c83383b0bc4cd07bc27425466a176833131adcec8",

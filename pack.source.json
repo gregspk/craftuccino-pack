@@ -179,6 +179,10 @@
       "mode": "once"
     },
     {
+      "path": "config/ambientsounds-client.json",
+      "mode": "once"
+    },
+    {
       "path": "shaderpacks/ComplementaryUnbound_r5.10.zip.txt",
       "mode": "once"
     },
