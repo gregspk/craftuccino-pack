@@ -2,6 +2,16 @@
   "schema": 1,
   "revisions": [
     {
+      "revision": 8,
+      "date": "2026-12-06",
+      "added": [
+        "Craftuccino"
+      ],
+      "updated": [
+        "Fabric API"
+      ]
+    },
+    {
       "revision": 7,
       "date": "2026-12-04",
       "added": [
