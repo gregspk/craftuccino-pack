@@ -422,6 +422,13 @@
       "mode": "once"
     },
     {
+      "path": "config/simpleblood.json",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/config/simpleblood.json",
+      "sha512": "9dd38dfc4af1e7460a81b11dd968e6f0e51d303cd7c053469aa4668b96697d37aaca787b51a2038b250df47a1c870f3267a1a640e697afe3a55f55711e1b2a56",
+      "size": 27483,
+      "mode": "once"
+    },
+    {
       "path": "shaderpacks/ComplementaryUnbound_r5.10.zip.txt",
       "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/shaderpacks/ComplementaryUnbound_r5.10.zip.txt",
       "sha512": "b036c23d05f64f63c73f787c9697c8bc3029fcf1dfa49364ae3089a1d80800587b6758f8b7cb1a09568a7f1c83383b0bc4cd07bc27425466a176833131adcec8",
