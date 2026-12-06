@@ -83,7 +83,7 @@
     },
     {
       "project": "fabric-api",
-      "version": "0.166.2+26.3"
+      "version": "0.169.0+26.3"
     },
     {
       "project": "fabric-language-kotlin",
@@ -139,7 +139,7 @@
     }
   ],
   "name": "Craftuccino",
-  "revision": 7,
+  "revision": 8,
   "shaders": [
     "complementary-unbound"
   ],
@@ -151,6 +151,10 @@
     {
       "name": "CustomSkinLoader",
       "file": "CustomSkinLoader_Universal-15.1.jar"
+    },
+    {
+      "name": "Craftuccino",
+      "file": "craftuccino-1.0.0.jar"
     }
   ],
   "files_base_url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/mods",
@@ -180,5 +184,17 @@
       "mode": "always"
     }
   ],
-  "extras_base_url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras"
+  "extras_base_url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras",
+  "servers": [
+    {
+      "id": "survie",
+      "name": "Survie",
+      "address": "survie.craftuccino.party:25565"
+    },
+    {
+      "id": "creatif",
+      "name": "Créatif",
+      "address": "creatif.craftuccino.party:25566"
+    }
+  ]
 }
