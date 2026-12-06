@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Craftuccino",
-  "revision": 10,
+  "revision": 11,
   "minecraft": "26.3",
   "loader": {
     "type": "fabric",
@@ -183,6 +183,14 @@
       "sha512": "d81fa97e11784c19d42f89c2f433831d007603dd7193cee45fa177e4a6a9c52b384b198586e04a0f7f63cd996fed713322578bde9a8db57e1188854ae5cbe584",
       "size": 72677,
       "page": "https://modrinth.com/mod/ferrite-core"
+    },
+    {
+      "name": "Lithium",
+      "file": "lithium-fabric-0.26.5+mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/rdd6X1L9/lithium-fabric-0.26.5%2Bmc26.3.jar",
+      "sha512": "291b058673d634dca6cc64c1342923e75dfe9764e51ce82b778563f80627cf750510c2834cfa0480cfbb7d5b5b409627c27cc3113963955138caedb2e305d80f",
+      "size": 924082,
+      "page": "https://modrinth.com/mod/lithium"
     },
     {
       "name": "Fzzy Config",
