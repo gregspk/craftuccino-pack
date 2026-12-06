@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Craftuccino",
-  "revision": 7,
+  "revision": 8,
   "minecraft": "26.3",
   "loader": {
     "type": "fabric",
@@ -162,10 +162,10 @@
     },
     {
       "name": "Fabric API",
-      "file": "fabric-api-0.166.2+26.3.jar",
-      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/Zns5SSRA/fabric-api-0.166.2%2B26.3.jar",
-      "sha512": "fb686a9fa923248328107a12498229d6951e316257f18b7d0e4cbd6885ba447ed50a44076a8a5ba47cfe2043b329db3587ab000aeab1face26b2587a5d4ba6b5",
-      "size": 1797523,
+      "file": "fabric-api-0.169.0+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/nhe4QKNC/fabric-api-0.169.0%2B26.3.jar",
+      "sha512": "de3cf06d71059aeaf57f8e24ef32ca32316ef0d97b499998797807c30d87509868dad221d752658d50f0a4940342cd4dbe11ded3aa7a04b8c9c3c2c2c86b6772",
+      "size": 1830910,
       "page": "https://modrinth.com/mod/fabric-api"
     },
     {
@@ -287,14 +287,22 @@
       "sha512": "1c3ee525200d3dff69b19d4667f0c40155d0a8eedcfed4749ec8883fcf169bcf1123942a87ca73ecf46002fded35ec653bb902b0d3900c42f4eab0323793daf2",
       "size": 222917,
       "page": null
+    },
+    {
+      "name": "Craftuccino",
+      "file": "craftuccino-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/mods/craftuccino-1.0.0.jar",
+      "sha512": "5fd7a0ed0efba2d0fc5f8971b18f4057967228690dec1e10b4527f518442adc790bb94a3cf39e93262757fdccef0dba694ed29feae92aed0d5ca306100e01e04",
+      "size": 3195241,
+      "page": null
     }
   ],
   "files": [
     {
-      "path": "shaderpacks/ComplementaryUnbound_r5.10.zip",
-      "url": "https://cdn.modrinth.com/data/R6NEzAwj/versions/QJiYQisE/ComplementaryUnbound_r5.10.zip",
-      "sha512": "bccfca6b07ea4c75b3d7c8bfb875de54ecb3ce4416c960194974d887b65c2aebc9ebd2f6911356bdcb2b0f8740ce70adbf2fdf2e39698616c194104400f70e62",
-      "size": 567391,
+      "path": "shaderpacks/ComplementaryUnbound_r5.10.1.zip",
+      "url": "https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip",
+      "sha512": "a4dd92aad49c96db70c12e5958febb45aea39db9d05705b9e7cab564c3e24c7b41ed39ce900a955747f2505728198b996320117429a26854781ec47264dbad02",
+      "size": 567670,
       "mode": "always"
     },
     {
@@ -338,6 +346,22 @@
       "sha512": "8953877c82e368eddd6e41861eb8ea912527d89ba1f2bffa2e7e9fc9af45343deae1bf2fe9211ba1c5c517f03d06a80868c4dc247a687a52036f8a6f5872f918",
       "size": 19271864,
       "mode": "always"
+    }
+  ],
+  "servers": [
+    {
+      "id": "survie",
+      "name": "Survie",
+      "address": "survie.craftuccino.party:25565",
+      "description": null,
+      "map": null
+    },
+    {
+      "id": "creatif",
+      "name": "Créatif",
+      "address": "creatif.craftuccino.party:25566",
+      "description": null,
+      "map": null
     }
   ]
 }
