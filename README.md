@@ -13,7 +13,7 @@ ne sont plus dans la liste.
 | `pack.source.json` | Ce que tu écris : version de Minecraft, Fabric, liste des mods Modrinth. |
 | `pack.json` | Généré par l'outil `craftuccino-pack`, lu par le launcher. Ne pas l'éditer à la main. |
 | `changelog.json` | Généré par l'outil quand `revision` change : historique affiché dans Freshly Roasted. |
-| `mods/` | Mods perso absents de Modrinth (CustomSkinLoader, Traveler's Titles). |
+| `mods/` | Mods absents de Modrinth : mod maison Craftuccino, CustomSkinLoader, Traveler's Titles. |
 | `extras/` | Fichiers posés dans le jeu : resource packs et réglages imposés (`always`), réglages par défaut écrits une seule fois (`once` : `options.txt`, Iris, shader). |
 
 ## Changer le pack
