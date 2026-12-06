@@ -66,6 +66,46 @@
       "version": "2.2.1+mod"
     },
     {
+      "project": "dungeons-and-taverns-desert-temple-overhaul",
+      "version": "2.2+mod"
+    },
+    {
+      "project": "dungeons-and-taverns-jungle-temple-overhaul",
+      "version": "2.2+mod"
+    },
+    {
+      "project": "dungeons-and-taverns-mineshaft-overhaul",
+      "version": "2.0.1+mod"
+    },
+    {
+      "project": "dungeons-and-taverns-nether-fortress-overhaul",
+      "version": "3.2.1+mod"
+    },
+    {
+      "project": "dungeons-and-taverns-ocean-monument-overhaul",
+      "version": "2.3+mod"
+    },
+    {
+      "project": "dungeons-and-taverns-pillager-outpost-overhaul",
+      "version": "3.4.2+mod"
+    },
+    {
+      "project": "dungeons-and-taverns-stronghold-overhaul",
+      "version": "3.0.1+mod"
+    },
+    {
+      "project": "dungeons-and-taverns-swamp-hut-overhaul",
+      "version": "3+mod"
+    },
+    {
+      "project": "simple-blood",
+      "version": "1.4.0+26.3"
+    },
+    {
+      "project": "stormies-spiders",
+      "version": "3.3.1-fabric"
+    },
+    {
       "project": "entity-model-features",
       "version": "3.3.15-fabric-26.3"
     },
@@ -143,7 +183,7 @@
     }
   ],
   "name": "Craftuccino",
-  "revision": 11,
+  "revision": 12,
   "shaders": [
     {
       "project": "complementary-unbound",
@@ -183,6 +223,10 @@
       "mode": "once"
     },
     {
+      "path": "config/simpleblood.json",
+      "mode": "once"
+    },
+    {
       "path": "shaderpacks/ComplementaryUnbound_r5.10.zip.txt",
       "mode": "once"
     },
@@ -192,6 +236,22 @@
     },
     {
       "path": "resourcepacks/CustomPackV2.zip",
+      "mode": "always"
+    },
+    {
+      "path": "resourcepacks/FreshAnimations_v1.11.2_26.1+.zip",
+      "mode": "always"
+    },
+    {
+      "path": "resourcepacks/FA+All_Extensions-v1.10.2.zip",
+      "mode": "always"
+    },
+    {
+      "path": "resourcepacks/FA+Classic_Horses-v1.6.2.zip",
+      "mode": "always"
+    },
+    {
+      "path": "resourcepacks/FA+Player-v1.1.zip",
       "mode": "always"
     }
   ],

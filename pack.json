@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Craftuccino",
-  "revision": 11,
+  "revision": 12,
   "minecraft": "26.3",
   "loader": {
     "type": "fabric",
@@ -127,6 +127,86 @@
       "sha512": "ac268ca6254052a6e134edc38f4e3fa914ede99735a5f636bd33d265a95cbee8f260af81236da43e0791b1d243c8a878f3d87ec5788825e8a0956aba2f38326f",
       "size": 5917344,
       "page": "https://modrinth.com/mod/dungeons-and-taverns-woodland-mansion-overhaul"
+    },
+    {
+      "name": "Dungeons and Taverns Desert Temple Overhaul",
+      "file": "dungeons-and-taverns-desert-temple-overhaul-2.2.jar",
+      "url": "https://cdn.modrinth.com/data/7JTDDmRT/versions/Pz42qz4P/dungeons-and-taverns-desert-temple-overhaul-2.2.jar",
+      "sha512": "00273aa4c758ee25d40532cce082adae3de704ec7a48fe17cab1e30232b132b6c0b76b6cdbe77877e16a19903474e6887a67f7622caa91fd26044af09d39c082",
+      "size": 412138,
+      "page": "https://modrinth.com/mod/dungeons-and-taverns-desert-temple-overhaul"
+    },
+    {
+      "name": "Dungeons and Taverns Jungle Temple Overhaul",
+      "file": "dungeons-and-taverns-jungle-temple-overhaul-2.2.jar",
+      "url": "https://cdn.modrinth.com/data/oHjYCS0f/versions/pF9bn2gi/dungeons-and-taverns-jungle-temple-overhaul-2.2.jar",
+      "sha512": "e7b54d3160bcc7cdf629d0ac933224309dd83bbcc0790b7abcc35b93af50bfd3c2d1f18d246cea5d50fa2bca2785f5d5e69a18564f95d1aaca172dcd5bdf28b1",
+      "size": 292878,
+      "page": "https://modrinth.com/mod/dungeons-and-taverns-jungle-temple-overhaul"
+    },
+    {
+      "name": "Dungeons and Taverns Mineshaft Overhaul",
+      "file": "dungeons-and-taverns-mineshaft-overhaul-2.0.1.jar",
+      "url": "https://cdn.modrinth.com/data/ozLFhOy3/versions/4kvqc3O1/dungeons-and-taverns-mineshaft-overhaul-2.0.1.jar",
+      "sha512": "bf87f5a2ccd95d5166e965369dba98214fd62f2a5c936dc58be6a4c6a3ec5e228fb73a923d9fdea18be73c2bbcb377630860dce20bcc6f28fb32b31e88af9604",
+      "size": 1397873,
+      "page": "https://modrinth.com/mod/dungeons-and-taverns-mineshaft-overhaul"
+    },
+    {
+      "name": "Dungeons and Taverns Nether Fortress Overhaul",
+      "file": "dungeons-and-taverns-nether-fortress-overhaul-3.2.1.jar",
+      "url": "https://cdn.modrinth.com/data/8Dbnvm77/versions/IxUX6U93/dungeons-and-taverns-nether-fortress-overhaul-3.2.1.jar",
+      "sha512": "4781b5a1f4e28431f5796ae072223b1dd2f7db8978a161245524da8feea323223e02b96209d397245c75d89936ea4f7cc10c82b62cc01589b4143cba9c117295",
+      "size": 577753,
+      "page": "https://modrinth.com/mod/dungeons-and-taverns-nether-fortress-overhaul"
+    },
+    {
+      "name": "Dungeons and Taverns Ocean Monument Overhaul",
+      "file": "dungeons-and-taverns-ocean-monument-overhaul-2.3.jar",
+      "url": "https://cdn.modrinth.com/data/z6GJ3ycD/versions/k9Bj5hfz/dungeons-and-taverns-ocean-monument-overhaul-2.3.jar",
+      "sha512": "bc60891ee99cda94a08f14a3ad7496d9481fe16b3d742a17c61a272f5f812a99137a928d15e4ba1455a3076718bcacac6a7072703fd37b2c5389c652abbedaf2",
+      "size": 3262956,
+      "page": "https://modrinth.com/mod/dungeons-and-taverns-ocean-monument-overhaul"
+    },
+    {
+      "name": "Dungeons and Taverns Pillager Outpost Overhaul",
+      "file": "dungeons-and-taverns-pillager-outpost-overhaul-3.4.2.jar",
+      "url": "https://cdn.modrinth.com/data/QIt10I7z/versions/nCmbkuPY/dungeons-and-taverns-pillager-outpost-overhaul-3.4.2.jar",
+      "sha512": "acad931c7b15ac9ce8df44d0127aebce6ce84805de3d841cc55b59d31af2467de314b4e0f4d137abe80c4c92150c9e6a4eb4f813db311cdd1fea36cf08038285",
+      "size": 335997,
+      "page": "https://modrinth.com/mod/dungeons-and-taverns-pillager-outpost-overhaul"
+    },
+    {
+      "name": "Dungeons and Taverns Stronghold Overhaul",
+      "file": "dungeons-and-taverns-stronghold-overhaul-3.0.1.jar",
+      "url": "https://cdn.modrinth.com/data/rYocd2LE/versions/hNKbQ85c/dungeons-and-taverns-stronghold-overhaul-3.0.1.jar",
+      "sha512": "f4afe3fc8a21a1eeba458813603eb3fd51783759699d8d6a2728389c9a66bdcd5dac02a2baae59a7142f071f21046cf2711bb7d2aa4f6a28179d0cf02802237d",
+      "size": 2710723,
+      "page": "https://modrinth.com/mod/dungeons-and-taverns-stronghold-overhaul"
+    },
+    {
+      "name": "Dungeons and Taverns Swamp Hut Overhaul",
+      "file": "dungeons-and-taverns-swamp-hut-overhaul-3.jar",
+      "url": "https://cdn.modrinth.com/data/nWSeFpQt/versions/YqbzSXYi/dungeons-and-taverns-swamp-hut-overhaul-3.jar",
+      "sha512": "29f3d95a3efc40d2e5f74534196faa7e254ea9a7ae5d7f0114a8e3d18416a13bb8e3bdd24787d81fd070f4d067900fb9e747d4e3d624d2cd07be27fad61e17e0",
+      "size": 215644,
+      "page": "https://modrinth.com/mod/dungeons-and-taverns-swamp-hut-overhaul"
+    },
+    {
+      "name": "Simple Blood",
+      "file": "simpleblood-fabric-1.4.0+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/lAKYDTAr/versions/awlNctgU/simpleblood-fabric-1.4.0%2B26.3.jar",
+      "sha512": "352abba2ec652a990f6bc797b9f800a7885573a49d12640af0cdc9cb7416a1f20ef0698b06da8ff0859c46e9890d95bf2afcdf826e0435dffa484ecbc61eca08",
+      "size": 1360994,
+      "page": "https://modrinth.com/mod/simple-blood"
+    },
+    {
+      "name": "Stormie's Spiders",
+      "file": "stormiespiders-fabric-26.3-3.3.1.jar",
+      "url": "https://cdn.modrinth.com/data/3dsI6Hle/versions/jTOAPFV5/stormiespiders-fabric-26.3-3.3.1.jar",
+      "sha512": "77c1c62322caea42f1f4ffb8924f5713b0ee04b431ba23dfb26629d09f4ba1c3efd12e9f56b1fb34a6f315d48b6d555e1c868eedd423d1766e2a0c57b316024f",
+      "size": 1625694,
+      "page": "https://modrinth.com/mod/stormies-spiders"
     },
     {
       "name": "[EMF] Entity Model Features",
@@ -323,8 +403,8 @@
     {
       "path": "options.txt",
       "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/options.txt",
-      "sha512": "8e288829f892704a413bfdc82fd25204805ac5bef05a16214b1c1454ccf44cfee5441b01117f15e5a39e6f201c52505b16bfa476986c0c2c68693bbd76b85c45",
-      "size": 7282,
+      "sha512": "3e24ce08907e2da32a978a5b92bde4e9753e5fcf642e4aa06f127b1a0d135a3f2137c86ea46eec086ae0fd12e100ba2f8b9456ad6cacac4bacb77db23ce6b6e5",
+      "size": 7422,
       "mode": "once"
     },
     {
@@ -339,6 +419,13 @@
       "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/config/ambientsounds-client.json",
       "sha512": "d83d2399ad07cc1c7759285a49fc6273dc3b6d9fc574764a6aac18b8084851ed217c1e95d0989570b0880e93f98a4289638898295378c17cee74de6defe10672",
       "size": 27,
+      "mode": "once"
+    },
+    {
+      "path": "config/simpleblood.json",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/config/simpleblood.json",
+      "sha512": "9dd38dfc4af1e7460a81b11dd968e6f0e51d303cd7c053469aa4668b96697d37aaca787b51a2038b250df47a1c870f3267a1a640e697afe3a55f55711e1b2a56",
+      "size": 27483,
       "mode": "once"
     },
     {
@@ -360,6 +447,34 @@
       "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/resourcepacks/CustomPackV2.zip",
       "sha512": "8953877c82e368eddd6e41861eb8ea912527d89ba1f2bffa2e7e9fc9af45343deae1bf2fe9211ba1c5c517f03d06a80868c4dc247a687a52036f8a6f5872f918",
       "size": 19271864,
+      "mode": "always"
+    },
+    {
+      "path": "resourcepacks/FreshAnimations_v1.11.2_26.1+.zip",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/resourcepacks/FreshAnimations_v1.11.2_26.1+.zip",
+      "sha512": "c0a529479b9e43465d8b5c5f939711fded92d92fd26053b75fcbe0560046e23655f2d429d108b286cbfceb0470960b5a519ac2311ab108899b7529b76a9e9e30",
+      "size": 778725,
+      "mode": "always"
+    },
+    {
+      "path": "resourcepacks/FA+All_Extensions-v1.10.2.zip",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/resourcepacks/FA+All_Extensions-v1.10.2.zip",
+      "sha512": "ce89573c5e5364ebcab978f15d5a7a34145eb0faa989f84589c6d9e3eb2549c13fa7dde86193f5dc4477d2cd0ae9f8c20264b8b3ee197d5612b239d0ab87add9",
+      "size": 551933,
+      "mode": "always"
+    },
+    {
+      "path": "resourcepacks/FA+Classic_Horses-v1.6.2.zip",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/resourcepacks/FA+Classic_Horses-v1.6.2.zip",
+      "sha512": "7bb650efc1e45e20c230bce65b650e5079c7fc2683ed2e2a40926a4adfd0fac56cda7e27771ae5baf65023274143c1cbf55342b4af41f7b0595b200ec4cf28ac",
+      "size": 199595,
+      "mode": "always"
+    },
+    {
+      "path": "resourcepacks/FA+Player-v1.1.zip",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/resourcepacks/FA+Player-v1.1.zip",
+      "sha512": "d2a5c46ae53e4bb6355604a1ade253ab49f1deb205f5ee69085014965241d3c9623204951ab174a5dbdaf24d9b25ecae9a1638cc6a13d780b398a6d70d157a4e",
+      "size": 110203,
       "mode": "always"
     }
   ],

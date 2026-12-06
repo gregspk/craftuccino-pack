@@ -34,3 +34,7 @@ Craftuccino n'est pas un produit officiel Mojang ni Microsoft.
 `mods/CustomSkinLoader_Universal-15.1.jar` : [CustomSkinLoader](https://github.com/xfl03/MCCustomSkinLoader)
 (xfl03, JLChnToZ, ZekerZhayard), licence GPL-3.0, fichier non modifié (licence
 incluse dans l'archive, sources sur le dépôt du projet).
+
+`extras/resourcepacks/FreshAnimations_*.zip` et `FA+*.zip` : [Fresh Animations](https://modrinth.com/resourcepack/fresh-animations)
+et ses extensions, par FreshLX. Fichiers non modifiés ; leurs conditions
+autorisent l'inclusion dans un modpack (`FAterms&conditions.txt` dans chaque archive).
