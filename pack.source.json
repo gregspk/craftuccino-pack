@@ -143,7 +143,7 @@
     }
   ],
   "name": "Craftuccino",
-  "revision": 11,
+  "revision": 12,
   "shaders": [
     {
       "project": "complementary-unbound",
@@ -192,6 +192,22 @@
     },
     {
       "path": "resourcepacks/CustomPackV2.zip",
+      "mode": "always"
+    },
+    {
+      "path": "resourcepacks/FreshAnimations_v1.11.2_26.1+.zip",
+      "mode": "always"
+    },
+    {
+      "path": "resourcepacks/FA+All_Extensions-v1.10.2.zip",
+      "mode": "always"
+    },
+    {
+      "path": "resourcepacks/FA+Classic_Horses-v1.6.2.zip",
+      "mode": "always"
+    },
+    {
+      "path": "resourcepacks/FA+Player-v1.1.zip",
       "mode": "always"
     }
   ],

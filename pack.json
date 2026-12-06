@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Craftuccino",
-  "revision": 11,
+  "revision": 12,
   "minecraft": "26.3",
   "loader": {
     "type": "fabric",
@@ -323,8 +323,8 @@
     {
       "path": "options.txt",
       "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/options.txt",
-      "sha512": "8e288829f892704a413bfdc82fd25204805ac5bef05a16214b1c1454ccf44cfee5441b01117f15e5a39e6f201c52505b16bfa476986c0c2c68693bbd76b85c45",
-      "size": 7282,
+      "sha512": "3e24ce08907e2da32a978a5b92bde4e9753e5fcf642e4aa06f127b1a0d135a3f2137c86ea46eec086ae0fd12e100ba2f8b9456ad6cacac4bacb77db23ce6b6e5",
+      "size": 7422,
       "mode": "once"
     },
     {
@@ -360,6 +360,34 @@
       "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/resourcepacks/CustomPackV2.zip",
       "sha512": "8953877c82e368eddd6e41861eb8ea912527d89ba1f2bffa2e7e9fc9af45343deae1bf2fe9211ba1c5c517f03d06a80868c4dc247a687a52036f8a6f5872f918",
       "size": 19271864,
+      "mode": "always"
+    },
+    {
+      "path": "resourcepacks/FreshAnimations_v1.11.2_26.1+.zip",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/resourcepacks/FreshAnimations_v1.11.2_26.1+.zip",
+      "sha512": "c0a529479b9e43465d8b5c5f939711fded92d92fd26053b75fcbe0560046e23655f2d429d108b286cbfceb0470960b5a519ac2311ab108899b7529b76a9e9e30",
+      "size": 778725,
+      "mode": "always"
+    },
+    {
+      "path": "resourcepacks/FA+All_Extensions-v1.10.2.zip",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/resourcepacks/FA+All_Extensions-v1.10.2.zip",
+      "sha512": "ce89573c5e5364ebcab978f15d5a7a34145eb0faa989f84589c6d9e3eb2549c13fa7dde86193f5dc4477d2cd0ae9f8c20264b8b3ee197d5612b239d0ab87add9",
+      "size": 551933,
+      "mode": "always"
+    },
+    {
+      "path": "resourcepacks/FA+Classic_Horses-v1.6.2.zip",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/resourcepacks/FA+Classic_Horses-v1.6.2.zip",
+      "sha512": "7bb650efc1e45e20c230bce65b650e5079c7fc2683ed2e2a40926a4adfd0fac56cda7e27771ae5baf65023274143c1cbf55342b4af41f7b0595b200ec4cf28ac",
+      "size": 199595,
+      "mode": "always"
+    },
+    {
+      "path": "resourcepacks/FA+Player-v1.1.zip",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/resourcepacks/FA+Player-v1.1.zip",
+      "sha512": "d2a5c46ae53e4bb6355604a1ade253ab49f1deb205f5ee69085014965241d3c9623204951ab174a5dbdaf24d9b25ecae9a1638cc6a13d780b398a6d70d157a4e",
+      "size": 110203,
       "mode": "always"
     }
   ],

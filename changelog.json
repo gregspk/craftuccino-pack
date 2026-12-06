@@ -2,6 +2,17 @@
   "schema": 1,
   "revisions": [
     {
+      "revision": 12,
+      "date": "2026-12-06",
+      "settings": true,
+      "added": [
+        "Fresh Animations",
+        "Fresh Animations : All Extensions",
+        "Fresh Animations : Classic Horses",
+        "Fresh Animations : Player"
+      ]
+    },
+    {
       "revision": 11,
       "date": "2026-12-06",
       "settings": true,

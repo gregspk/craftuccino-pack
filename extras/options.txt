@@ -65,7 +65,7 @@ damageTiltStrength:1.0
 highContrast:false
 highContrastBlockOutline:false
 narratorHotkey:true
-resourcePacks:["vanilla","file/VanillaTweaks_v1.1.zip","file/CustomPackV2.zip"]
+resourcePacks:["vanilla","file/VanillaTweaks_v1.1.zip","file/CustomPackV2.zip","file/FreshAnimations_v1.11.2_26.1+.zip","file/FA+All_Extensions-v1.10.2.zip","file/FA+Classic_Horses-v1.6.2.zip","file/FA+Player-v1.1.zip"]
 incompatibleResourcePacks:[]
 lang:en_gb
 chatVisibility:0
