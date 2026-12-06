@@ -139,7 +139,7 @@
     }
   ],
   "name": "Craftuccino",
-  "revision": 8,
+  "revision": 9,
   "shaders": [
     {
       "project": "complementary-unbound",
@@ -157,7 +157,7 @@
     },
     {
       "name": "Craftuccino",
-      "file": "craftuccino-1.0.0.jar"
+      "file": "craftuccino-1.1.0.jar"
     }
   ],
   "files_base_url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/mods",
