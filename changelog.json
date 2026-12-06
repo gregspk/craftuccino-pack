@@ -2,6 +2,14 @@
   "schema": 1,
   "revisions": [
     {
+      "revision": 10,
+      "date": "2026-12-06",
+      "updated": [
+        "[EMF] Entity Model Features",
+        "[ETF] Entity Texture Features"
+      ]
+    },
+    {
       "revision": 9,
       "date": "2026-12-06",
       "updated": [
