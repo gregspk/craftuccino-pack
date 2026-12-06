@@ -129,6 +129,86 @@
       "page": "https://modrinth.com/mod/dungeons-and-taverns-woodland-mansion-overhaul"
     },
     {
+      "name": "Dungeons and Taverns Desert Temple Overhaul",
+      "file": "dungeons-and-taverns-desert-temple-overhaul-2.2.jar",
+      "url": "https://cdn.modrinth.com/data/7JTDDmRT/versions/Pz42qz4P/dungeons-and-taverns-desert-temple-overhaul-2.2.jar",
+      "sha512": "00273aa4c758ee25d40532cce082adae3de704ec7a48fe17cab1e30232b132b6c0b76b6cdbe77877e16a19903474e6887a67f7622caa91fd26044af09d39c082",
+      "size": 412138,
+      "page": "https://modrinth.com/mod/dungeons-and-taverns-desert-temple-overhaul"
+    },
+    {
+      "name": "Dungeons and Taverns Jungle Temple Overhaul",
+      "file": "dungeons-and-taverns-jungle-temple-overhaul-2.2.jar",
+      "url": "https://cdn.modrinth.com/data/oHjYCS0f/versions/pF9bn2gi/dungeons-and-taverns-jungle-temple-overhaul-2.2.jar",
+      "sha512": "e7b54d3160bcc7cdf629d0ac933224309dd83bbcc0790b7abcc35b93af50bfd3c2d1f18d246cea5d50fa2bca2785f5d5e69a18564f95d1aaca172dcd5bdf28b1",
+      "size": 292878,
+      "page": "https://modrinth.com/mod/dungeons-and-taverns-jungle-temple-overhaul"
+    },
+    {
+      "name": "Dungeons and Taverns Mineshaft Overhaul",
+      "file": "dungeons-and-taverns-mineshaft-overhaul-2.0.1.jar",
+      "url": "https://cdn.modrinth.com/data/ozLFhOy3/versions/4kvqc3O1/dungeons-and-taverns-mineshaft-overhaul-2.0.1.jar",
+      "sha512": "bf87f5a2ccd95d5166e965369dba98214fd62f2a5c936dc58be6a4c6a3ec5e228fb73a923d9fdea18be73c2bbcb377630860dce20bcc6f28fb32b31e88af9604",
+      "size": 1397873,
+      "page": "https://modrinth.com/mod/dungeons-and-taverns-mineshaft-overhaul"
+    },
+    {
+      "name": "Dungeons and Taverns Nether Fortress Overhaul",
+      "file": "dungeons-and-taverns-nether-fortress-overhaul-3.2.1.jar",
+      "url": "https://cdn.modrinth.com/data/8Dbnvm77/versions/IxUX6U93/dungeons-and-taverns-nether-fortress-overhaul-3.2.1.jar",
+      "sha512": "4781b5a1f4e28431f5796ae072223b1dd2f7db8978a161245524da8feea323223e02b96209d397245c75d89936ea4f7cc10c82b62cc01589b4143cba9c117295",
+      "size": 577753,
+      "page": "https://modrinth.com/mod/dungeons-and-taverns-nether-fortress-overhaul"
+    },
+    {
+      "name": "Dungeons and Taverns Ocean Monument Overhaul",
+      "file": "dungeons-and-taverns-ocean-monument-overhaul-2.3.jar",
+      "url": "https://cdn.modrinth.com/data/z6GJ3ycD/versions/k9Bj5hfz/dungeons-and-taverns-ocean-monument-overhaul-2.3.jar",
+      "sha512": "bc60891ee99cda94a08f14a3ad7496d9481fe16b3d742a17c61a272f5f812a99137a928d15e4ba1455a3076718bcacac6a7072703fd37b2c5389c652abbedaf2",
+      "size": 3262956,
+      "page": "https://modrinth.com/mod/dungeons-and-taverns-ocean-monument-overhaul"
+    },
+    {
+      "name": "Dungeons and Taverns Pillager Outpost Overhaul",
+      "file": "dungeons-and-taverns-pillager-outpost-overhaul-3.4.2.jar",
+      "url": "https://cdn.modrinth.com/data/QIt10I7z/versions/nCmbkuPY/dungeons-and-taverns-pillager-outpost-overhaul-3.4.2.jar",
+      "sha512": "acad931c7b15ac9ce8df44d0127aebce6ce84805de3d841cc55b59d31af2467de314b4e0f4d137abe80c4c92150c9e6a4eb4f813db311cdd1fea36cf08038285",
+      "size": 335997,
+      "page": "https://modrinth.com/mod/dungeons-and-taverns-pillager-outpost-overhaul"
+    },
+    {
+      "name": "Dungeons and Taverns Stronghold Overhaul",
+      "file": "dungeons-and-taverns-stronghold-overhaul-3.0.1.jar",
+      "url": "https://cdn.modrinth.com/data/rYocd2LE/versions/hNKbQ85c/dungeons-and-taverns-stronghold-overhaul-3.0.1.jar",
+      "sha512": "f4afe3fc8a21a1eeba458813603eb3fd51783759699d8d6a2728389c9a66bdcd5dac02a2baae59a7142f071f21046cf2711bb7d2aa4f6a28179d0cf02802237d",
+      "size": 2710723,
+      "page": "https://modrinth.com/mod/dungeons-and-taverns-stronghold-overhaul"
+    },
+    {
+      "name": "Dungeons and Taverns Swamp Hut Overhaul",
+      "file": "dungeons-and-taverns-swamp-hut-overhaul-3.jar",
+      "url": "https://cdn.modrinth.com/data/nWSeFpQt/versions/YqbzSXYi/dungeons-and-taverns-swamp-hut-overhaul-3.jar",
+      "sha512": "29f3d95a3efc40d2e5f74534196faa7e254ea9a7ae5d7f0114a8e3d18416a13bb8e3bdd24787d81fd070f4d067900fb9e747d4e3d624d2cd07be27fad61e17e0",
+      "size": 215644,
+      "page": "https://modrinth.com/mod/dungeons-and-taverns-swamp-hut-overhaul"
+    },
+    {
+      "name": "Simple Blood",
+      "file": "simpleblood-fabric-1.4.0+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/lAKYDTAr/versions/awlNctgU/simpleblood-fabric-1.4.0%2B26.3.jar",
+      "sha512": "352abba2ec652a990f6bc797b9f800a7885573a49d12640af0cdc9cb7416a1f20ef0698b06da8ff0859c46e9890d95bf2afcdf826e0435dffa484ecbc61eca08",
+      "size": 1360994,
+      "page": "https://modrinth.com/mod/simple-blood"
+    },
+    {
+      "name": "Stormie's Spiders",
+      "file": "stormiespiders-fabric-26.3-3.3.1.jar",
+      "url": "https://cdn.modrinth.com/data/3dsI6Hle/versions/jTOAPFV5/stormiespiders-fabric-26.3-3.3.1.jar",
+      "sha512": "77c1c62322caea42f1f4ffb8924f5713b0ee04b431ba23dfb26629d09f4ba1c3efd12e9f56b1fb34a6f315d48b6d555e1c868eedd423d1766e2a0c57b316024f",
+      "size": 1625694,
+      "page": "https://modrinth.com/mod/stormies-spiders"
+    },
+    {
       "name": "[EMF] Entity Model Features",
       "file": "entity_model_features-3.3.15-26.3-fabric.jar",
       "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/nFpkhGzf/entity_model_features-3.3.15-26.3-fabric.jar",
