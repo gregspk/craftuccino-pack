@@ -5,11 +5,7 @@
       "revision": 8,
       "date": "2026-12-06",
       "added": [
-        "ComplementaryUnbound_r5.10.1",
         "Craftuccino"
-      ],
-      "removed": [
-        "ComplementaryUnbound_r5.10"
       ],
       "updated": [
         "Fabric API"

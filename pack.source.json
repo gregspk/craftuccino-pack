@@ -141,7 +141,10 @@
   "name": "Craftuccino",
   "revision": 8,
   "shaders": [
-    "complementary-unbound"
+    {
+      "project": "complementary-unbound",
+      "version": "r5.10"
+    }
   ],
   "files": [
     {

@@ -299,10 +299,10 @@
   ],
   "files": [
     {
-      "path": "shaderpacks/ComplementaryUnbound_r5.10.1.zip",
-      "url": "https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip",
-      "sha512": "a4dd92aad49c96db70c12e5958febb45aea39db9d05705b9e7cab564c3e24c7b41ed39ce900a955747f2505728198b996320117429a26854781ec47264dbad02",
-      "size": 567670,
+      "path": "shaderpacks/ComplementaryUnbound_r5.10.zip",
+      "url": "https://cdn.modrinth.com/data/R6NEzAwj/versions/QJiYQisE/ComplementaryUnbound_r5.10.zip",
+      "sha512": "bccfca6b07ea4c75b3d7c8bfb875de54ecb3ce4416c960194974d887b65c2aebc9ebd2f6911356bdcb2b0f8740ce70adbf2fdf2e39698616c194104400f70e62",
+      "size": 567391,
       "mode": "always"
     },
     {
