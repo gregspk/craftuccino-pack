@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Craftuccino",
-  "revision": 13,
+  "revision": 14,
   "minecraft": "26.3",
   "loader": {
     "type": "fabric",
@@ -378,10 +378,10 @@
     },
     {
       "name": "Craftuccino",
-      "file": "craftuccino-1.1.0.jar",
-      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/mods/craftuccino-1.1.0.jar",
-      "sha512": "d61f01511757c24725066db3f5eb77f17a66d4ea00a810b2624be2de617b943523331f7be0246a092e3312ec94a4ec6643fee357c059ca6ac79830fe9c967f67",
-      "size": 3201498,
+      "file": "craftuccino-1.2.0.jar",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/mods/craftuccino-1.2.0.jar",
+      "sha512": "7cb4254e19941d0fa2ae69fff7daa99c69ff6c0878f4746a052a472200f1b9267f4e4ce90770e02a3628531e0ba22a5d766f0d5d512c5b0fa9f0688c0eab972e",
+      "size": 3202379,
       "page": null
     }
   ],
