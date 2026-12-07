@@ -2,11 +2,16 @@
   "schema": 1,
   "revisions": [
     {
+      "revision": 13,
+      "date": "2026-12-07",
+      "settings": true
+    },
+    {
       "revision": 12,
       "date": "2026-12-06",
       "settings": true,
       "added": [
-        "Dungeons and Taverns : temples du désert et de la jungle, mineshafts, forteresses du Nether, monuments, avant-postes, forteresses de l'End, cabanes des marais",
+        "Dungeons and Taverns : 8 structures refaites (temples, mineshafts, forteresses, monument, avant-postes, cabanes)",
         "Simple Blood",
         "Stormie's Spiders",
         "Fresh Animations et ses extensions (All Extensions, Classic Horses, Player)"
