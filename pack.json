@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Craftuccino",
-  "revision": 12,
+  "revision": 13,
   "minecraft": "26.3",
   "loader": {
     "type": "fabric",
@@ -426,6 +426,69 @@
       "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/config/simpleblood.json",
       "sha512": "9dd38dfc4af1e7460a81b11dd968e6f0e51d303cd7c053469aa4668b96697d37aaca787b51a2038b250df47a1c870f3267a1a640e697afe3a55f55711e1b2a56",
       "size": 27483,
+      "mode": "once"
+    },
+    {
+      "path": "config/xaero/lib/client.cfg",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/config/xaero/lib/client.cfg",
+      "sha512": "bdb681aeb61766238952ad062700f811d267c0f2aeac94e7cf356de36d91f19ea3e2c41dcaa5b2930479f9275bb5862e4ca47442286def6e3c9618c9ba932037",
+      "size": 26,
+      "mode": "once"
+    },
+    {
+      "path": "config/xaero/lib/profiles/default.cfg",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/config/xaero/lib/profiles/default.cfg",
+      "sha512": "02399da7ff280b84cbb078538e4e85e00c785cea8c2beb50457eb6ebabb91634ab131cc1bbd30692c286eee0467d27856cd2cac0c9c18d799bf19171d1d0a3fa",
+      "size": 121,
+      "mode": "once"
+    },
+    {
+      "path": "config/xaero/minimap/client.cfg",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/config/xaero/minimap/client.cfg",
+      "sha512": "45526f5d47396565801fa90b788c0818ce9fd390533b9a96331c0a2750554809adc7d33b89c657f3a68428228804495c3715ad97aa86d9756c46cde1b949f330",
+      "size": 235,
+      "mode": "once"
+    },
+    {
+      "path": "config/xaero/minimap/profiles/default.cfg",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/config/xaero/minimap/profiles/default.cfg",
+      "sha512": "49f4b4839061a536717c2385201c2f6a8a497121d923f6ddef22efd889834d28bd183c370ef2c1097f04ced73dbe06cc52710f486b56b24ced8a447e8dc8de41",
+      "size": 3923,
+      "mode": "once"
+    },
+    {
+      "path": "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json",
+      "sha512": "55a9eb8305ca06fc9d03224c5dcbf39c0505c96b589efacc27e22dd39df7b5473e432a9fa90894e99f7d217e904cb86fa389a028653067a64b8e0b272a361b24",
+      "size": 5556,
+      "mode": "once"
+    },
+    {
+      "path": "config/xaero/minimap/profiles/info_display_config/default.cfg.txt",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/config/xaero/minimap/profiles/info_display_config/default.cfg.txt",
+      "sha512": "004c01f07cef309cb5b1fa8d23f2696ba89b177b7b71b51f82dff876a78ad29da453d854f43195894b6e0061d1fd75202b741a47e570eb1c9a202f149a10012f",
+      "size": 685,
+      "mode": "once"
+    },
+    {
+      "path": "config/xaero/world-map/client.cfg",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/config/xaero/world-map/client.cfg",
+      "sha512": "1d99e0646265f6fd043c86948eedf6138d4962adfb9da1fd579f5d0cfce1cb58ed586265067e4dd0e55dd80bf56a735b7f1d4692ef8a46c2c9678d9388588668",
+      "size": 521,
+      "mode": "once"
+    },
+    {
+      "path": "config/xaero/world-map/profiles/default.cfg",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/config/xaero/world-map/profiles/default.cfg",
+      "sha512": "07c04255696b031cc6d567fe90ecac0e01fdaa3799bae24357e2ce2f2f43b1a6036da6f73e342b2de5def2a61dfe68ff16f70b5b9e3710da2b8acf908d1b7446",
+      "size": 1619,
+      "mode": "once"
+    },
+    {
+      "path": "config/xaerohud.txt",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/config/xaerohud.txt",
+      "sha512": "4988364b349e3f1b08a2c8d15b671866c8364668e85ce9e6ac111d1c3e3fb0452b67d32bde95f12cebb797cf617f1a38361c46153e63088dfa511a2370d01868",
+      "size": 125,
       "mode": "once"
     },
     {
