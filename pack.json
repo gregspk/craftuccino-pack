@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Craftuccino",
-  "revision": 14,
+  "revision": 15,
   "minecraft": "26.3",
   "loader": {
     "type": "fabric",
@@ -382,6 +382,14 @@
       "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/mods/craftuccino-1.2.0.jar",
       "sha512": "7cb4254e19941d0fa2ae69fff7daa99c69ff6c0878f4746a052a472200f1b9267f4e4ce90770e02a3628531e0ba22a5d766f0d5d512c5b0fa9f0688c0eab972e",
       "size": 3202379,
+      "page": null
+    },
+    {
+      "name": "WorldEdit",
+      "file": "worldedit-mod-7.4.6.jar",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/mods/worldedit-mod-7.4.6.jar",
+      "sha512": "3bc4fbf2ee36746f54dc036283b3ded3f17fd91991eaa1ead76b0861aa902cd7ffbc0962db0065d8690e46d1c4890847ebe97ee0b4e36a979b41168c30586ee4",
+      "size": 5166790,
       "page": null
     }
   ],

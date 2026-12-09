@@ -183,7 +183,7 @@
     }
   ],
   "name": "Craftuccino",
-  "revision": 14,
+  "revision": 15,
   "shaders": [
     {
       "project": "complementary-unbound",
@@ -202,6 +202,10 @@
     {
       "name": "Craftuccino",
       "file": "craftuccino-1.2.0.jar"
+    },
+    {
+      "name": "WorldEdit",
+      "file": "worldedit-mod-7.4.6.jar"
     }
   ],
   "files_base_url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/mods",
