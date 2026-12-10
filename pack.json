@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Craftuccino",
-  "revision": 15,
+  "revision": 16,
   "minecraft": "26.3",
   "loader": {
     "type": "fabric",
@@ -546,6 +546,13 @@
       "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/resourcepacks/FA+Player-v1.1.zip",
       "sha512": "d2a5c46ae53e4bb6355604a1ade253ab49f1deb205f5ee69085014965241d3c9623204951ab174a5dbdaf24d9b25ecae9a1638cc6a13d780b398a6d70d157a4e",
       "size": 110203,
+      "mode": "always"
+    },
+    {
+      "path": "config/worldedit/worldedit.properties",
+      "url": "https://raw.githubusercontent.com/gregspk/craftuccino-pack/main/extras/config/worldedit/worldedit.properties",
+      "sha512": "a8908008fdb2859c7682a836ea17616435822de65bded368c5ee31b795e832c724924b65a49e67bf1360a5b146677b6be176598f3ee215fefc0f92f3c8d863e3",
+      "size": 2470,
       "mode": "always"
     }
   ],

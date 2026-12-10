@@ -183,7 +183,7 @@
     }
   ],
   "name": "Craftuccino",
-  "revision": 15,
+  "revision": 16,
   "shaders": [
     {
       "project": "complementary-unbound",
@@ -292,6 +292,10 @@
     },
     {
       "path": "resourcepacks/FA+Player-v1.1.zip",
+      "mode": "always"
+    },
+    {
+      "path": "config/worldedit/worldedit.properties",
       "mode": "always"
     }
   ],
