@@ -2,6 +2,11 @@
   "schema": 1,
   "revisions": [
     {
+      "revision": 16,
+      "date": "2026-12-10",
+      "settings": true
+    },
+    {
       "revision": 15,
       "date": "2026-12-09",
       "added": [
